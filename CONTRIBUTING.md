@@ -57,6 +57,12 @@ If you discover a security bug:
 
 ---
 
+## Licensing
+
+Unless a repository specifies otherwise, contributions submitted to `@TylerHats` repositories are licensed under the target repository's `LICENSE` (and any additional license exception or contributor agreement documented in that repository).
+
+---
+
 ## Code of Conduct
 
 Participation in all `@TylerHats` projects is governed by the [Code of Conduct](CODE_OF_CONDUCT.md).
